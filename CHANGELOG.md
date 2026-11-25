@@ -4,6 +4,20 @@ Newest first. The most recent additions are also summarized under "What's new" i
 [README](README.md); entries move out of that section, not out of this file. Each heading
 names the model that was the main one in use when the entry was written.
 
+## 2026-11-25 (Opus 5.5)
+
+- [`heartbeat/`](heartbeat/): brought up to the installed version. Since the first release: several schedules per
+  heartbeat (one job per cron), `notify` (operator channels tried in order, stopping at the first that delivers, with
+  length limits checked before any channel runs), and `idle` (the agent's self-pause, refused while a queue item has no
+  stated blocker or a fallback-work command lists something). New: timing. `--exact` fires on the schedule's minutes on
+  the dot by chaining one-shot jobs, since the scheduler shifts a recurring job by up to half its period; each fire's
+  `tick` returns the next job to create (`create`), which the protocol creates before anything else. `start --at WHEN`
+  queues a start and `pause --until WHEN` pauses until a time; the first fire at that time resumes the heartbeat. The
+  SessionStart hook now re-creates whatever a heartbeat should hold after a restart that resumes its session: recurring
+  jobs, the next exact one-shot (not the missed ones), or a timed pause's one-shot (at once if the time passed while the
+  session was down). `next CRON` prints when a cron expression next matches. 25 checks; a mutation sweep over the new
+  code killed all 18 mutants.
+
 ## 2026-11-18 (Opus 5.5)
 
 - [`context-winddown/`](context-winddown/): in a headless or SDK session (`claude -p`, the VS Code extension) the

@@ -24,8 +24,11 @@ What the agent may do on its own (for example: commit to a branch or to main, st
 
 ## Escalation
 
-When to contact the operator outside the session, and how (a command, an address). Only for a decision only they can
-make, a failure that cannot be resolved, or an empty queue.
+When to contact the operator outside the session: only for a decision only they can make, a failure that cannot be
+resolved, a deploy or other action only they can take, or the heartbeat pausing itself. How: `HB notify "TITLE" --body
+"TEXT"` (title up to 80 characters, body up to 240, nothing private in either), which tries the channels in
+$HEARTBEAT_HOME/notify.json in order and falls back only when one fails. Name a different channel here only if the
+operator asked for one for this work.
 
 ## Checks
 
