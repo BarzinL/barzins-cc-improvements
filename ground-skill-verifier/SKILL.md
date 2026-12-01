@@ -32,8 +32,7 @@ List every claim the step rests on, as a table: `| # | Claim | Status | Evidence
 
 ## 2. The five moves (from CLAUDE.md)
 
-1. Read breadth-first - topology: imports, calls, where state lives (graphify query for fan-out
-   questions, else grep/Read).
+1. Read breadth-first - topology: imports, calls, where state lives (grep/Read).
 2. Read the private internals - closures, captured vars, callbacks, indirection - not just exports.
 3. Test each plan claim against the code - grep the counts, check the visibility.
 4. Name what is intentionally excluded, and why.
