@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 // context-winddown: compaction on the agent's signal instead of mid-sprint.
 //
 // After each main-thread turn the mod reads the context size. At or above the

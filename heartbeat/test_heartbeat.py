@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """Checks for heartbeat.py (the registry and the hook). Run: python3 ~/.claude/skills/heartbeat/test_heartbeat.py
 Each check uses its own temporary registry (HEARTBEAT_HOME), never the real one."""
 import json

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """Keep a validation record for numerical results: one JSON line per check of one
 result against an independent expectation. The tool decides pass or fail from the
 numbers; it does no domain science.

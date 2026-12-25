@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """The heartbeat registry and its hook: the deterministic half of the heartbeat skill (SKILL.md is the other half).
 
 A heartbeat is a session-only cron job that fires a fixed prompt into one Claude Code session, plus a plain-text file

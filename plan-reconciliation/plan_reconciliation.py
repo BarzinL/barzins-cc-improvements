@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """Claude Code Stop hook: a final report must account for every open plan item.
 
 When the session has a plan checklist and the turn is ending on a report (not on a

@@ -1,5 +1,7 @@
 # Barzin's Claude Code Improvements
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 Skills, hooks, and standing rules that make Claude Code verify things instead of guessing.
 Each one was written after a specific failure in real production work with Opus 4.8, Opus 5
 or Opus 5.5, and each says which failure. The Contents table names the model each one was
@@ -165,7 +167,9 @@ self-enforced discipline a guarantee would be the exact failure these exist to p
 is also why `discipline-compliance-scanner` exists: run against real work, it found
 bright-line rules broken hundreds of times by an agent that had "known" them throughout.
 
-MIT licensed. Written against Opus 4.8, Opus 5 and Opus 5.5; the disciplines are model-agnostic, and
+Licensed under [MIT + No Capture License (MITNC-1.1)](LICENSE) (free for commercial and
+non-commercial use by anyone other than Excluded Parties; source-available, not OSI Open
+Source). Written against Opus 4.8, Opus 5 and Opus 5.5; the disciplines are model-agnostic, and
 the transcript paths and payload shapes are Claude Code specific.
 `response-length-calibration` came out of Opus 5 work specifically - the coding was strong
 enough that response verbosity became the bottleneck, which is not where the earlier entries

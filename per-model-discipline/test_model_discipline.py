@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """The hook must recognise every model string a real machine emits, and the installer
 must refuse to report success when the thing it registered does not work.
 

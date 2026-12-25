@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """Install the per-model discipline hook, then prove it fires.
 
 Dry run by default: prints the file copies and a unified diff of the settings change,

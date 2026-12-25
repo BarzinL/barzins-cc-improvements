@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """Claude Code Stop hook: placeholder code written this turn must be disclosed.
 
 When the turn wrote placeholder code into a code file (todo!(), unimplemented!(),

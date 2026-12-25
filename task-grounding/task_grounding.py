@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """Claude Code UserPromptSubmit hook: add one short directive when a prompt falls
 into a category of work where the Fable 5.2 system card reports Opus 5.5 furthest
 behind (performance, visual, scientific), where a plan file is needed, or where a

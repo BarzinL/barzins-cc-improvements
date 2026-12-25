@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """UserPromptSubmit hook: inject model-specific instructions, read from payload files.
 
 Project instructions (`CLAUDE.md`) are written once, for whichever model normally

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
 """Standalone tests for measure.py. Run: python3 -I test_measure.py
 
 MEASURE=/path/to/other/measure.py runs the same cases against another copy.
